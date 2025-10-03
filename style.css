@@ -1,0 +1,87 @@
+body{
+    background:#EAEAEA ;
+    font-family:monospace;
+    font-size: 16px;
+}
+body, html{
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    background: #22438c;
+    padding: 20px;
+    margin-top: 20px 15px;
+}
+h3{
+    color: white;
+}
+ul{
+    list-style: none;
+    overflow: hidden;
+    background: #22438c;
+    margin: 0px;
+    padding: 0px;
+}
+li{
+    float: left;
+}
+li a, .dropbtn{
+    display: inline-block;
+    color: white;
+    padding: 14px 16px;
+    background: #22438c;
+    text-decoration: none;
+}
+li a:hover, .dropdown:hover .dropbtn{
+    background: orangered;
+}
+li.dropdown{
+    display:inline-block;
+}
+.contact-form{
+    background: #22438c;
+}
+.dropdown-content a{
+    color: white;
+    display: block;
+    text-align: left;
+    border: 1px solid rbg(207, 207, 207);
+}
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background: #22438c;
+    width: 180px;
+}
+.dropdown-content a:hover{
+    background: orangered;
+    color: white;
+}
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+main{
+    max-width: 1800px;
+    padding: 20px;
+    margin: 0 auto;
+
+    background: #FFFFFF;
+}
+footer{
+    background: #22438c;
+    color: white;
+    padding: 20px;
+}
+input[type="submit"],
+input[type="reset"] {
+  padding: 5px 10px;
+  margin: 5px 2px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background-color: orangered;
+}
